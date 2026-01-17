@@ -1,0 +1,121 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.navbar-brand{
+    font-size: 2rem;
+}
+
+.nav-item{
+    font-size: 20px;
+}
+
+nav{
+    background-color: rgb(221, 228, 221);
+    position: relative;
+}
+.navbar2{
+     background-color: rgb(221, 228, 221);
+}
+
+.carousel-item:hover{
+    scale: 1.1;
+}
+
+.text{
+    margin-left: 26vh;
+    margin-top: 12vh;
+    font-size: 4rem;
+}
+
+.award{
+    border: 1px solid rgb(255, 255, 255);
+    margin-top: 4vh;
+    margin-left: 16vh;
+    font-size: 2rem;
+    padding: 15px;
+    width: 30vw;
+}
+.image{
+    height: 45vh;
+    width: 55vw;
+    margin-top: 50px;
+    margin-left: 5vh;
+    border: 3px solid black;
+    
+}
+
+.image2{
+    width: 20vw;
+    height: 45vh;
+    margin-left: 18vh;
+    margin-top: 50px;
+     border: 3px solid black;
+}
+
+.lorem{
+    font-size: 1.5rem;
+    margin-left: 26vh;
+}
+
+.history {
+    margin-top: 3vh;    
+    margin-left: 30vh;
+    font-size: 2.5rem;
+    white-space: nowrap;
+    
+    
+}
+
+.text1{
+    margin-top: 5vh;
+    position: absolute;
+    left: 50px;
+    
+
+    /* margin-left: 10vh; */
+}
+
+.choose{
+    font-size: 2.5rem;
+    color: rgb(65, 80, 75);
+
+}
+
+.fa-calendar-alt , .fa-tasks, .fa-pencil-ruler ,.fa-user, .fa-hand-holding-usd ,.fa-check{
+    color: #0d6b68 !important;
+}
+
+.img-fluid{
+    scale: 1.1;
+}
+
+.footer {
+     background-color: rgb(63, 85, 63);
+    
+}
+
+.footer p,
+.footer a {
+    color: #aabcbc;
+    text-decoration: none;
+}
+
+.footer a:hover {
+    color: black;
+}
+
+.footer-links li {
+    margin-bottom: 10px;
+}
+
+.footer .btn-outline-light {
+    width: 36px;
+    height: 36px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
